@@ -61,12 +61,12 @@ Translate conversational corrections into explicit scopes. Example:
 
 The receiving agent must know both **what is locked** and **what may be reconsidered**.
 
-## Worked pattern: mehmeh
+## Worked pattern: examplebrand
 
 The session produced a strong handoff because it distinguished:
 
-- canonical brand `mehmeh` from visible script styling `Mehmeh`
-- locked square-cut katakana `メメ` mascot eyes from superseded `M.M` tests
+- canonical brand `examplebrand` from visible script styling `ExampleBrand`
+- locked square-cut katakana `the mascot lettering` mascot eyes from superseded `M.M` tests
 - locked mascot geometry/head scale from editable wordmark/lockup decisions
 - current Sacramento-based hospitality-signature wordmark from the earlier Inter and rounded custom wordmarks
 - inspiration from photographed signage from direct copying
@@ -76,7 +76,7 @@ The continuation brief told the next agent to inspect the current masters, suppl
 ## Common failures
 
 - **Latest-files-only handoff:** loses why earlier alternatives were rejected.
-- **No case note:** the next agent treats `mehmeh` and visible `Mehmeh` as contradictory.
+- **No case note:** the next agent treats `examplebrand` and visible `ExampleBrand` as contradictory.
 - **No lock scope:** a typography revision accidentally redraws the mascot.
 - **Nested ZIP without direct masters:** forces avoidable extraction before inspection.
 - **Unlabeled alternatives:** the next agent blends rejected and accepted directions.

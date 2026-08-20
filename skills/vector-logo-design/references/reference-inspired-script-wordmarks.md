@@ -19,7 +19,7 @@ Describe the reference through transferable attributes:
 
 ## Efficient selection workflow
 
-1. Lock the brand spelling and decide whether the visible wordmark may use an opening capital. `mehmeh` as a brand and `Mehmeh` as a stylized wordmark can coexist, but the distinction must be documented rather than accidental.
+1. Lock the brand spelling and decide whether the visible wordmark may use an opening capital. `examplebrand` as a brand and `ExampleBrand` as a stylized wordmark can coexist, but the distinction must be documented rather than accidental.
 2. Shortlist two or three commercially usable/open-license foundations that match the extracted grammar.
 3. Render only the relevant brand string in lowercase and opening-capital forms on one internal contact sheet.
 4. Select one direction by resemblance **in spirit**, readability, originality, and compatibility with the symbol. Do not deliver a pile of generic font options when one resolved result is requested.
@@ -59,6 +59,6 @@ A thin signature and a bold mascot can feel unrelated. Check:
 
 Do not alter an accepted mascot while changing its wordmark. Compose from the preserved mascot master and verify the named symbol/eye geometry remains intact.
 
-## mehmeh worked decision
+## examplebrand worked decision
 
-For the supplied hospitality-neon reference, internal studies compared Sacramento, Allura, and Italianno in lowercase and opening-capital forms. Sacramento with an opening capital gesture best retained a flowing connected rhythm without drifting into bridal calligraphy. The public brand remained `mehmeh`; the visible stylization was documented as `Mehmeh`. The saved square-cut katakana `メメ` eye mascot remained unchanged.
+For the supplied hospitality-neon reference, internal studies compared Sacramento, Allura, and Italianno in lowercase and opening-capital forms. Sacramento with an opening capital gesture best retained a flowing connected rhythm without drifting into bridal calligraphy. The public brand remained `examplebrand`; the visible stylization was documented as `ExampleBrand`. The saved square-cut katakana `the mascot lettering` eye mascot remained unchanged.

@@ -2,7 +2,7 @@
 
 Use this reference when a finished mascot gains a brand name and needs a companion wordmark. It covers both original custom lettering and restrained font-derived outlines; choose the direction from the brand brief rather than assuming mascot-shaped type is always better.
 
-## Worked construction: `mehmeh`
+## Worked construction: `examplebrand`
 
 The useful lesson is the system, not the specific brand:
 
@@ -19,7 +19,7 @@ A practical wide-wordmark canvas is `viewBox="0 0 1450 360"`. For this proportio
 
 ## Scandinavian reset after decorative lettering is rejected
 
-The first `mehmeh` companion wordmark was technically sound—original vector strokes, repeated named letter groups, round terminals, 256 px survival, and a verified mascot lockup—but the user rejected the text itself as not good enough and requested something `simple Scandinavian`.
+The first `examplebrand` companion wordmark was technically sound—original vector strokes, repeated named letter groups, round terminals, 256 px survival, and a verified mascot lockup—but the user rejected the text itself as not good enough and requested something `simple Scandinavian`.
 
 The problem was not path quality. The wool-like `m` arches, highly rounded `e`, and ear-like `h` made the wordmark too bubbly and too eager to imitate the mascot. Continuing to polish those motifs would have automated the wrong direction. The correction was a full typographic reset:
 
@@ -31,7 +31,7 @@ The problem was not path quality. The wool-like `m` arches, highly rounded `e`, 
 
 A successful concrete implementation used **Inter Variable**, designed by Swedish designer Rasmus Andersson, under SIL Open Font License 1.1:
 
-- exact text: `mehmeh`
+- exact text: `examplebrand`
 - variation instance: `wght=500`, `opsz=32`
 - tracking: `45` units on a `2048` UPM (`0.02197265625em`)
 - output: one outlined SVG path per glyph occurrence with stable IDs

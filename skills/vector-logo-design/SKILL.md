@@ -51,7 +51,7 @@ For cloud/wool/organic bodies, prefer one continuous filled silhouette with one 
 
 ### 3. Treat typography and symbols as geometry
 
-First lock the **exact visible sequence and count** before drawing. `メーメ`, two separate `メ` eyes, and Latin `meh-meh` are different briefs. Do not infer or restore punctuation/long-vowel marks after the user removes them.
+First lock the **exact visible sequence and count** before drawing. `the mascot lettering`, two separate `メ` eyes, and Latin `meh-meh` are different briefs. Do not infer or restore punctuation/long-vowel marks after the user removes them.
 
 Choose one of two explicit construction modes:
 
@@ -79,7 +79,7 @@ Use when the user rejects premade fonts or asks for custom lettering:
 7. Distinguish **outer rounded tips** from an **inner crossing junction**. If the short secondary stroke should merge into the long primary sweep, terminate its centerline on the primary stroke centerline. Do not continue it past the crossing: a round cap beyond the intersection creates a visible bulb/nub even when both paths are otherwise smooth. Inspect the junction at high magnification, not only the complete logo.
 8. For cross-application handoff, preserve the editable stroked master and also offer an expanded/outlined interchange SVG if stroke rendering may vary between editors.
 
-See `references/sheep-meeme-case.md` for the corrected mascot-lettering workflow, `templates/custom-me-eyes.svg` for the base font-free construction, `templates/rounded-tip-custom-me-eyes.svg` for round-cap terminals, and `templates/rounded-tip-clean-junction-me-eyes.svg` for a no-nub merged junction.
+See `references/custom-wordmark-and-lockup.md` for the font-free mascot-lettering construction workflow, and `references/editable-vector-handoff.md` for the packaging contract.
 
 ### 4. Design for contrast and background behavior
 
@@ -159,7 +159,6 @@ For a single-body tucked-head mascot:
 6. Keep all required eye glyph geometry fully inside the black opening. If white glyphs spill onto white wool, they visually disappear and become punctuation; shrink and center them, then re-render at 256 px.
 7. Deliver one resolved mark when the user explicitly rejects option exploration.
 
-Use `templates/single-body-tucked-head.svg` as a font-free starting construction.
 
 ### 5E. Freeze an accepted design before micro-variation
 
@@ -225,7 +224,7 @@ By default, the first wordmark direction should be **simple Scandinavian restrai
 
 Treat either direction as a small repeatable type system:
 
-1. Lock the exact visible sequence, case, spacing, and punctuation before drawing (`mehmeh`, `meh meh`, and `meh-meh` are different identities).
+1. Lock the exact visible sequence, case, spacing, and punctuation before drawing (`examplebrand`, `meh meh`, and `meh-meh` are different identities).
 2. Reuse a small set of geometric rules across letters: stroke weight, terminal shape, arch radius, counter openness, ascender height, and baseline.
 3. Give repeated letters identical underlying geometry unless an intentional alternate adds real value. Name groups by letter and occurrence (`LETTER_M_1`, `LETTER_M_2`) so the master remains easy to edit.
 4. Introduce brand-specific motifs only when the user explicitly wants custom display lettering. For a soft mascot, wool-like `m` arches, open `e` bowls, and ear-like `h` ascenders can create affinity—but they can also make a wordmark feel childish or over-designed. In a Scandinavian direction, remove those motifs and let proportion, spacing, and weight carry the identity.
@@ -236,10 +235,9 @@ Treat either direction as a small repeatable type system:
 9. Measure expanded-master fidelity by rendering both versions to the same dimensions and comparing edge differences. Small antialiasing differences are acceptable; visible changes to counters, terminals, spacing, or letter rhythm are not.
 10. Package the standalone wordmark and the approved lockup as separate primary assets. Do not force the mascot into every application.
 11. Treat punctuation-bearing mascot micro-marks as an **optical composition**, not merely normal typesetting shrunk down. A baseline period between eye glyphs can read as a nose, while an oversized/heavy sequence can look pasted onto the face. Compare the literal sequence at full size and true icon size; test one weight lighter, about 10% smaller, and optically center punctuation when that preserves the requested reading. Keep the public wordmark typography unchanged unless the user also rejects it.
-12. A later request to “save the previous version” is a **selection/reversion signal**, not permission to blend experiments. Restore the exact earlier eye geometry from its preserved master, keep later Latin/punctuation tests archived separately, and modify only the newly named attribute. For “`メメ` eyes, no rounded edge,” scope `no rounded edge` to the eye group unless the user also names the fluffy body: use `stroke-linecap="butt"` and `stroke-linejoin="miter"`, retain two glyphs with no dash, then inspect enlarged terminals and the true 256 px icon. Do not square the mascot’s outer wool silhouette by accident.
-13. When the user supplies photographed signage or another brand as a typography reference, extract transferable attributes—slant, connectivity, stroke contrast, loops, opening-capital scale, baseline, and formality—rather than tracing its glyphs. Internally compare a small licensed shortlist on the exact brand string, select one resolved direction, and document any case distinction such as brand `mehmeh` versus visible `Mehmeh`. For connected scripts, apply OpenType shaping (`kern`, `liga`, `calt`) with HarfBuzz before converting FontTools glyphs to outlines; a naïve cmap loop can break joins and spacing. Keep an accepted mascot frozen while changing only the wordmark, then QA the standalone script near 256 px wide and the full lockup near 512 px wide.
+12. A later request to “save the previous version” is a **selection/reversion signal**, not permission to blend experiments. Restore the exact earlier eye geometry from its preserved master, keep later Latin/punctuation tests archived separately, and modify only the newly named attribute. For “`the mascot lettering` eyes, no rounded edge,” scope `no rounded edge` to the eye group unless the user also names the fluffy body: use `stroke-linecap="butt"` and `stroke-linejoin="miter"`, retain two glyphs with no dash, then inspect enlarged terminals and the true 256 px icon. Do not square the mascot’s outer wool silhouette by accident.
+13. When the user supplies photographed signage or another brand as a typography reference, extract transferable attributes—slant, connectivity, stroke contrast, loops, opening-capital scale, baseline, and formality—rather than tracing its glyphs. Internally compare a small licensed shortlist on the exact brand string, select one resolved direction, and document any case distinction such as brand `examplebrand` versus visible `ExampleBrand`. For connected scripts, apply OpenType shaping (`kern`, `liga`, `calt`) with HarfBuzz before converting FontTools glyphs to outlines; a naïve cmap loop can break joins and spacing. Keep an accepted mascot frozen while changing only the wordmark, then QA the standalone script near 256 px wide and the full lockup near 512 px wide.
 
-See `references/custom-wordmark-and-lockup.md` for a worked mascot-wordmark construction, geometric stroke expansion, QA, and handoff pattern. See `references/mehmeh-scandinavian-mm-eyes.md` for the typographic-reset pattern after decorative lettering is rejected, geometry-locked Latin eye experiments, and clean reversion to the preferred square-cut katakana eye variant. See `references/reference-inspired-script-wordmarks.md` for the style-abstraction, HarfBuzz shaping, case-lock, and signature-lockup workflow.
 
 ### 5I. Save decision state for cross-agent continuation
 
@@ -263,7 +261,7 @@ When auditing a received handoff rather than creating one:
 - do not leave an older lockup inside `CURRENT_PREFERRED` without an explicit `legacy` or `superseded` label
 - separate technical acceptance (integrity, vector purity, portability, reproducibility) from visual acceptance (legibility, balance, and small-size survival)
 
-See `references/cross-agent-logo-handoff.md` for the folder structure, manifest checklist, lock-scope examples, and the mehmeh worked pattern. See `references/handoff-archive-audit.md` for a reusable received-ZIP audit covering safe extraction, nested integrity, duplicate IDs, vector/PDF checks, transparent-preview pitfalls, and build reproducibility.
+See `references/cross-agent-logo-handoff.md` for the folder structure, manifest checklist, lock-scope examples, and the examplebrand worked pattern. See `references/handoff-archive-audit.md` for a reusable received-ZIP audit covering safe extraction, nested integrity, duplicate IDs, vector/PDF checks, transparent-preview pitfalls, and build reproducibility.
 
 ### 6. Validate technically
 

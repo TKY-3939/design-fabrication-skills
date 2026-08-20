@@ -33,7 +33,7 @@ PX  = DPI / 25.4                    # px per mm
 mm  = lambda v: v * PX
 
 A3_W, A3_H   = 420.0, 297.0         # A3 landscape
-CW_MM, CH_MM = 63.0, 88.0           # e.g. official One Piece / standard TCG card
+CW_MM, CH_MM = 63.0, 88.0           # e.g. standard TCG card
 CW, CH = round(CW_MM * PX), round(CH_MM * PX)     # 744 x 1039 px
 W,  H  = round(A3_W * PX), round(A3_H * PX)       # 4961 x 3508 px
 ```
@@ -61,7 +61,7 @@ assert BOTTOM <= A3_H - 6, f"height overflow {BOTTOM}"
 The most important judgement call in this class of task. Scaling the cards to make a layout
 fit destroys the entire point of the deliverable, but silently doing it looks like success.
 
-Worked example: the full official One Piece field (rotated Life column + 5 Character slots +
+Worked example: the full official trading-card game field (rotated Life column + 5 Character slots +
 separate Deck column) needs **466 mm** of width. A3 is 420 mm. Resolution:
 
 - **Kept** every slot at exactly 63 × 88 mm.
@@ -86,7 +86,6 @@ Image models cannot place a 63.00 mm rectangle, and they hallucinate text. So:
 Then blend the plate down before compositing so the overlay reads cleanly:
 `bg = Image.blend(bg, Image.new("RGB", size, (250,244,230)), 0.16)`.
 See `gpt-image-2-hana-workflow` for the raw Codex Responses call; background-plate prompt
-specifics for this class are in `references/one-piece-tcg-playmat-a3.md`.
 
 ## 5. Verify the printed size from the OUTPUT FILE, not from your code
 
@@ -241,5 +240,4 @@ falling back on recall.
 
 ## References
 
-- `references/one-piece-tcg-playmat-a3.md` — full worked build: official field layout, the
   466-vs-420 mm A3 conflict and its resolution, background-plate prompt, verified numbers.
