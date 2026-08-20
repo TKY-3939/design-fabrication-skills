@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Original font-free メ メ construction with rounded exterior tips and
+  a clean merged junction. The short stroke terminates on the long-stroke
+  centerline; it does not continue through and create an inner capped nub.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 128" fill="none">
+  <rect width="240" height="128" rx="16" fill="#050505"/>
+
+  <defs>
+    <g id="meEye"
+       fill="none"
+       stroke="#FFFFFF"
+       stroke-width="15"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+      <!-- Secondary stroke: endpoint (61,47) sits inside primary sweep -->
+      <path d="M11 24C29 29 46 39 61 47"/>
+      <!-- Longer asymmetric primary sweep -->
+      <path d="M78 6C73 31 61 52 42 69C31 79 19 87 7 94"/>
+    </g>
+  </defs>
+
+  <use href="#meEye" transform="translate(24 14) scale(.82)"/>
+  <use href="#meEye" transform="translate(128 14) scale(.82)"/>
+</svg>

@@ -1,0 +1,31 @@
+# Design & Fabrication Skills
+
+> Agent skills for design work that must survive contact with the physical world: exact-millimetre print production, PBR material map preparation, scalable vector logo systems, and programmatic architectural massing diagrams. Maintained by Mililab, a design studio in Tokyo working across interiors and furniture.
+
+License: MIT. Every skill derives from shipped client work rather than theory.
+
+## Core discipline
+
+All four skills share one method, which is the reason they exist:
+
+1. Author geometry in real-world units (millimetres), never in pixels back-solved to a physical size.
+2. Assert every span and fit before rendering, so impossible geometry fails loudly and early.
+3. Verify the result by reading the output file, never by trusting the code that produced it.
+4. Run a rendered visual QA pass before delivery.
+
+The failure mode in physical design is silent: artwork renders correctly and prints at the wrong size; a normal map looks right in the viewport and reads as plastic under a key light; a wordmark is legible at 400px and dissolves at favicon scale.
+
+## Skills
+
+- [print-exact-artwork-production](skills/print-exact-artwork-production/SKILL.md): Print-ready artwork at named physical sizes — playmats with true card slots, cut and fold guides, A-series posters, tiled copyright watermarks on rotated PDF pages. Covers mm-first authoring, assert-based fit checks, verifying printed size from the file, and PyMuPDF watermarking.
+- [pbr-material-map-prep](skills/pbr-material-map-prep/SKILL.md): Converting photographed materials such as leather, oak, boucle and stone into usable PBR sets — albedo delighting, normal generation, roughness derivation, and seamless tiling without visible repeat.
+- [vector-logo-design](skills/vector-logo-design/SKILL.md): Scalable logo systems delivered as SVG and PDF rather than raster previews — custom wordmark construction, icon-scale legibility verification, editable-source handoff, and scripts that lock variants against silent component drift between revisions.
+- [architectural-massing-svg](skills/architectural-massing-svg/SKILL.md): Programmatic axonometric building-massing and site diagrams in SVG, generated from coordinates — scale control, context cropping, neighbour rings, topography, boundary and envelope rendering.
+
+## Installation
+
+Standard agent-skill layout: one `SKILL.md` per skill, with optional `references/`, `scripts/`, and `templates/` directories. Clone the repository and copy the contents of `skills/` into your agent's skills directory. Each skill is self-contained.
+
+## Maintainer
+
+Mililab is a design studio based in Tokyo, working across interior design and furniture. Website: https://www.mililab.co

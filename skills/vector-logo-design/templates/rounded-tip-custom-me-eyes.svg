@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" fill="none">
+  <title>Original rounded-tip custom メ メ symbols</title>
+  <desc>Font-free hand-drawn vector strokes with round caps and joins.</desc>
+  <defs>
+    <g id="me-rounded" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Short secondary sweep -->
+      <path d="M11 24C29 29 46 39 64 54"/>
+      <!-- Longer asymmetric primary sweep -->
+      <path d="M78 6C73 31 61 52 42 69C31 79 19 87 7 94"/>
+    </g>
+  </defs>
+
+  <!-- Two separate メ symbols; intentionally no center dash -->
+  <g transform="translate(20 6)">
+    <use href="#me-rounded"/>
+  </g>
+  <g transform="translate(130 6)">
+    <use href="#me-rounded"/>
+  </g>
+</svg>
